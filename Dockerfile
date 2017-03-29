@@ -1,5 +1,5 @@
 FROM ubuntu:yakkety
-MAINTAINER Thomas Boerger <thomas@webhippie.de>
+MAINTAINER YukiRainee <6981053+YukiRainee@users.noreply.github.com>
 
 ENV DEBIAN_FRONTEND noninteractive
 
